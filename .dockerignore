@@ -1,0 +1,13 @@
+.venv/
+.env
+.env.example
+accounts.json
+accounts.json.bak
+.cache/
+.git/
+__pycache__/
+*.pyc
+docs/
+scripts/
+test_*.py
+README.md

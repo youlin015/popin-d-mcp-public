@@ -1,0 +1,25 @@
+.env
+.env.bak-*
+accounts.json
+accounts.json.bak
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.cache/
+.cache-test/
+
+# Local secrets and runtime data
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.p12
+*.pfx
+*.sqlite*
+*.db
+accounts.json
+node_modules/
+__pycache__/
